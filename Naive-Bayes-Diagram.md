@@ -1,5 +1,7 @@
 # Gaussian Naive Bayes
 
+[rumus yang digunakan](Naive-Bayes-Rumus.md)
+
 Metode yang digunakan untuk proses klasifikasi adalah **Gaussian Naive Bayes**. Ini dikarenakan data merupakan angka, bukan kata yang bisa diubah menjadi nilai 1,2, atau 3. Flowchart dibagi menjadi 2 bagian, yaitu 
 1. Flowchart untuk membuat model dari data training
 2. Flowchart untuk membuat final guess dari data test dan model
