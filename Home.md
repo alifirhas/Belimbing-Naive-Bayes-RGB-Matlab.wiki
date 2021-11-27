@@ -6,9 +6,9 @@ Semua dokumentasi, sketch, dan diagram akan ada disini.
 
 ## Diagram blok
 
-<center>
+<p align="center">
     <img src="images/blok-diagram.jpg">
-</center>
+</p>
 
 Input:
 - Kamera smartphone: digunakan untuk mengambil foto pada waktu testing
@@ -19,14 +19,14 @@ Process akan terjadi di komputer menggunakan matlab dan output berupa label ting
 
 Testing adalah proses untuk mengidentifikasi buah belimbing setelah proses training dilakukan
 
-<center>
+<p align="center">
     <img src="images/flowchart-context-testing.jpg">
-</center>
+</p>
 
 ## FLochart Traning
 
 Training adalah proses untuk membuat data yang diperlukan oleh proses klasifikasi belimbing pada proses testing.
 
-<center>
+<p align="center">
     <img src="images/flowchart-context-training.jpg">
-</center>
+</p>
