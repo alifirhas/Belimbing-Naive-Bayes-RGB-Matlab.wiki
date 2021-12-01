@@ -1,6 +1,6 @@
 Welcome to the Belimbing-Naive-Bayes-RGB-Matlab wiki!
 
-Semua dokumentasi, sketch, dan diagram akan ada disini.
+Semua dokumentasi, sketch, dan diagram akan ada di sini.
 
 # Context Sistem
 
@@ -15,7 +15,7 @@ Input:
 - Data citra: kumpulan gambar belimbing untuk proses training data
 
 Process akan terjadi di komputer menggunakan matlab dan output berupa label tingkat kematangan belimbing akan dikeluarkan pad monitor / jendela aplikasi.
-## Flochart Testing
+## Flowchart Testing
 
 Testing adalah proses untuk mengidentifikasi buah belimbing setelah proses training dilakukan
 
@@ -23,7 +23,7 @@ Testing adalah proses untuk mengidentifikasi buah belimbing setelah proses train
     <img src="images/flowchart-context-testing.jpg">
 </p>
 
-## FLochart Traning
+## Flowchart Training
 
 Training adalah proses untuk membuat data yang diperlukan oleh proses klasifikasi belimbing pada proses testing.
 

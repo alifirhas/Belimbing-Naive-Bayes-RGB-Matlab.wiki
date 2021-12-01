@@ -12,20 +12,21 @@ Metode yang digunakan untuk proses klasifikasi adalah **Gaussian Naive Bayes**. 
     <img src="images/naive-bayes-naive-bayes.jpg">
 </p>
 
-Context disini adalah membuat model pada proses training dan menghasilkan final guess pada proses test. 
+Context di sini adalah membuat model pada proses training dan menghasilkan final guess pada proses test. 
 
-## Flowchat Training
+## Flowchart Training
 
 <p align="center">
     <img src="images/naive-bayes-naive-bayes-train.jpg">
 </p>
 
-Context disini adalah membuat data model berupa
+Context di sini adalah membuat data model berupa
 
 1. Prior probabilities yang berisikan initial guess dari semua label
-2. Train result yang bersikan mean, label dan stdv dari data train
+2. Mean data yang berisikan mean dan label dari data train
+3. Standard Deviation data yang berisikan standard deviation dan label dari data train
 
-Keduanya kemudian akan disimpan pada 2 file .csv yang berbeda.
+Ketiganya kemudian akan disimpan pada 3 file .csv yang berbeda.
 
 ## Flowchart Testing
 
