@@ -11,3 +11,9 @@ Label guess dan label data test akan dibandingkan akurasinya dengan menggunakan 
 <p align="center">
     <img src="images/k-fold-k-fold-cross-validation.jpg">
 </p>
+
+## Flowchart Confusion Matrix
+
+<p align="center">
+    <img src="images/k-fold-confusion-matrix.jpg">
+</p>
