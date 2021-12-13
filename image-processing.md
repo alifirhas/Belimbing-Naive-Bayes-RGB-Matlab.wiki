@@ -1,5 +1,9 @@
 # Preprocessing
 
+## Context
+
+
+
 ## Resize
 <p align="center">
     <img src="images/Preprocessing-resize.jpg">
